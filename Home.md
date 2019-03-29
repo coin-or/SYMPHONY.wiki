@@ -33,29 +33,20 @@ SYMPHONY can utilize the libraries of GLPK to read GMPL files (a subset of AMPL)
  * Mac OSX (gcc and clang)
 
 
-## Testing Status
+# CURRENT BUILD STATUS
 
-Travis-CI (OS X and Linux) 
+[![Build Status](https://travis-ci.org/coin-or/SYMPHONY.svg?branch=master)](https://travis-ci.org/coin-or/SYMPHONY)
 
+[![Build status](https://ci.appveyor.com/api/projects/status/220ltxwv2w2ac51s/branch/master?svg=true)](https://ci.appveyor.com/project/tkralphs/symphony/branch/master)
 
-![](https://travis-ci.org/coin-or/SYMPHONY.svg?branch=master, link=https://travis-ci.org/coin-or/SYMPHONY) 
+## CITE
 
-Appveyor (Windows) 
+[![DOI](https://zenodo.org/badge/23689820.svg)](https://zenodo.org/badge/latestdoi/23689820)
+## DOWNLOAD
 
+[ ![Download](https://api.bintray.com/packages/coin-or/download/SYMPHONY/images/download.svg?version=5.6) ](https://bintray.com/coin-or/download/SYMPHONY/5.6)
 
-![](https://ci.appveyor.com/api/projects/status/220ltxwv2w2ac51s/branch/master?svg=true, link=https://ci.appveyor.com/project/tkralphs/symphony) 
-
-
-
-## Cite
-
-![](https://zenodo.org/badge/23689820.svg, link=https://zenodo.org/badge/latestdoi/23689820)
-
-
-## Download and Install
-
-![](https://api.bintray.com/packages/coin-or/download/SYMPHONY/images/download.svg?version=5.6, link=https://bintray.com/coin-or/download/SYMPHONY/5.6/link) 
-
+Binaries for most platforms are available for download from [Bintray](https://bintray.com/coin-or/download/SYMPHONY). Instructions for binary installation on specific platforms are below.
 
  * *Linux*: On Debian, SYMPHONY is available in the package `coinor-symphony` and can be installed with apt. On Fedora, SYMPHONY is available in the package `coin-or-SYMPHONY`. Pre-compiled binaries are also available on [BinTray](http://bintray.com/coin-or/download/SYMPHONY) and as part of the [COIN-OR Optimization Suite](https://www.coin-or.org/download/binary/OptimizationSuite/).
  * *Windows*: The easiest way to get SYMPHONY on Windows is to download binaries from [BinTray](http://bintray.com/coin-or/download/SYMPHONY) or just use the Windows installer for the [COIN Optimization Suite](http://www.coin-or.org/download/binary/OptimizationSuite), which provides Visual Studio compatible libraries and binaries (these are slightly out of date, however). 
@@ -65,61 +56,23 @@ Appveyor (Windows)
 
 Due to license incompatibilities, pre-compiled binaries lack some functionality and are not available for the distributed parallel version of SYMPHONY. If binaries are not available for your platform for the latest version and you would like to request them to be built and posted, feel free to let us know on the mailing list or by posting a [ticket](https://projects.coin-or.org/SYMPHONY/newticket).
 
-*Source code* can be obtained either by
-
- * Downloading a snapshot of the source code for the latest release version of SYMPHONY from the [SYMPHONY source code download page](http://www.coin-or.org/download/source/SYMPHONY), or
- * Checking out the latest stable source using a subversion client.
- * Checking out the code from [Github](https://github.com/coin-or/SYMPHONY)
-
-The recommended method is to use subversion because it makes it easier to obtain updates. Below are some quick start guides for building on common platforms. *More detailed build instructions are [BuildAndInstall here].*
-
-*Quick Start Guide for Unix-like Environments*
-
-In a Unix-like environment (such as Linux or CYGWIN), the following commands may be used to obtain and build SYMPHONY from source using either SVN or git in most cases. For SVN, do
-```
-svn checkout https://projects.coin-or.org/svn/SYMPHONY/stable/5.6 SYMPHONY-5.6
-cd SYMPHONY-5.6
-```
-For git do 
-```
-git clone --branch=stable/5.6 https://github.com/coin-or/SYMPHONY SYMPHONY-5.6
-cd SYMPHONY-5.6
-git clone --branch=stable/0.8 https://github.com/coin-or-tools/BuildTools/
-BuildTools/get.dependencies.sh fetch
-```
-Finally, do
-```
-./configure
-make
-make install
-```
-Optionally, once could also execute `make test` to run SYMPHONY's unit test. For much more detailed information on custom builds, see the [BuildAndInstall detailed install instructions] or the [User's Guide](http://www.coin-or.org/SYMPHONY/doc/SYMPHONY-5.6.14-Manual.pdf).
-
-*Quick Start Guide for Microsoft Visual C++ Users*
-
-For Microsoft Visual C++ users, there are project files for version 10 available in the MSVisualStudio directory. First, obtain the source code using either a Windows subversion client (see the [COIN-OR FAQ](http://www.coin-or.org/faqs.html#q4)) or download a snapshot. In MSVC++ Version 10, open the solution file and build the SYMPHONY project. The code should build out of the box with default settings. The procedure for other version of MSVC++ should be similar. For much more detailed information on custom builds (such as the parallel version), see the [BuildAndInstall detailed install instructions] file or the [User's Guide](http://www.coin-or.org/SYMPHONY/doc/SYMPHONY-5.6.14-Manual.pdf).
-
+*Source code* can be obtained either by cloning out the SYMPHONY repository at [Github](https://github.com/coin-or/SYMPHONY). For instructions on building from source, see the [INSTALL](https://github.com/coin-or/SYMPHONY/blob/master/INSTALL.md) file
 
 ## Documentation and Additional Information
 
- * [CurrentTestingStatus Current Testing Status]
- * [SYMPHONY FAQ](http://www.coin-or.org/SYMPHONY/faq.htm)
- * [User's Guide (On-line)](http://www.coin-or.org/SYMPHONY/man-5.6)
- * [User's Guide (PDF)](http://www.coin-or.org/SYMPHONY/doc/SYMPHONY-5.6.9-Manual.pdf)
+ * [SYMPHONY FAQ](https://coin-or.github.io/SYMPHONY/faq.htm)
+ * [User's Guide (On-line)](https://coin-or.github.io/SYMPHONY/man-5.6)
+ * [User's Guide (PDF)](https://coin-or.github.io/SYMPHONY/doc/SYMPHONY-5.6.17-Manual.pdf)
  * A tutorial on SYMPHONY (description of build process is slightly out of date).
     * Part 1: [http://coral.ie.lehigh.edu/~ted/files/talks/Basic-DIMACS06.pdf Basic Features]
     * Part 2: [http://coral.ie.lehigh.edu/~ted/files/talks/Advanced-DIMACS06.pdf Advanced Features]
- * [COINHelp](https://projects.coin-or.org/CoinHelp) Web site.
 
 
 ## Getting More Help
 
- * To report a bug, please submit a [trouble ticket](https://projects.coin-or.org/SYMPHONY/newticket). Note that to edit these pages or submit a trouble ticket, you must first [register and login](http://www.coin-or.org/usingTrac.html).
+ * To report a bug, please submit a [trouble ticket](https://github.com/coin-or/SYMPHONY/issues/new). 
 
- * There is a SYMPHONY user's mailing list for discussion. Please visit the [mailing list home](http://list.coin-or.org/mailman/listinfo/coin-symphony) to join or view the archives.
-
-
-## Development News
+## Development News (links are out of date)
 
 January 16, 2017
  * SYMPHONY [5.6.16](https://projects.coin-or.org/SYMPHONY/browser/releases/5.6.16) has been released.
