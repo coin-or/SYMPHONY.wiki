@@ -72,7 +72,11 @@ Due to license incompatibilities, pre-compiled binaries lack some functionality 
 
  * To report a bug, please submit a [trouble ticket](https://github.com/coin-or/SYMPHONY/issues/new). 
 
-## Development News (links are out of date)
+## Development News (links to old subversion repository are out of date)
+February 24, 2019
+ * SYMPHONY [5.6.17](https://github.com/coin-or/SYMPHONY/releases/tag/releases%2F5.6.17) has been released
+  * Update appveyor
+  * Fix several reported bugs (see PRs 10-12, Issue 2)
 
 January 16, 2017
  * SYMPHONY [5.6.16](https://projects.coin-or.org/SYMPHONY/browser/releases/5.6.16) has been released.
