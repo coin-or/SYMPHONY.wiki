@@ -4,7 +4,7 @@ These instructions are for building and installing SYMPHONY from source. For
 instructions on how to obtain pre-built binaries, please see the README file.
 The instructions here are for the standard build. For a more detailed
 explanation of the build options and for building in parallel, see the
-SYMPHONY [manual](
+SYMPHONY [manual](https://coin-or.github.io/SYMPHONY/doc/SYMPHONY-5.6.17-Manual.pdf).
 
 IMPORTANT: The build instructions have changed significantly. In most case,
 you do not need to clone this repository first! Please follow the instructions
